@@ -47,3 +47,10 @@ document.querySelectorAll('details.cantor').forEach(function (d) {
     }
   });
 });
+
+// so carrega o video quando a pessoa toca nele
+document.querySelectorAll('video[data-src]').forEach(function (v) {
+  v.addEventListener('pointerdown', function () {
+    if (!v.src) { v.src = v.dataset.src; v.load(); }
+  }, { once: true });
+});
