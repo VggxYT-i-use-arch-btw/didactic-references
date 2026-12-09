@@ -59,7 +59,7 @@ details.cantor summary::-webkit-details-marker{display:none}
 .foto img{width:100%;height:118%;object-fit:cover;object-position:center 32%;display:block;filter:grayscale(1) contrast(1.22) brightness(.98);mix-blend-mode:multiply}
 .nome{flex:1;display:flex;align-items:center;padding:10px 4px 10px 16px;min-width:0;
  font-family:Oswald,'Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;
- font-size:clamp(23px,6vw,42px);white-space:nowrap;line-height:1}
+ font-size:clamp(21px,5.4vw,38px);white-space:nowrap;overflow:hidden;line-height:1}
 .mais{flex:0 0 38px;position:relative;margin-right:14px;margin-left:6px}
 .mais::before,.mais::after{content:'';position:absolute;background:var(--red);left:50%;top:50%}
 .mais::before{width:30px;height:9px;transform:translate(-50%,-50%)}
@@ -93,7 +93,7 @@ footer{margin-top:58px;font-size:15px;opacity:.82}
  .card:nth-child(odd),.card:nth-child(even){margin:0}
  details.cantor summary{min-height:122px}
  details.cantor[open]{grid-column:1/-1}
- .nome{flex:0 1 auto}
+ .nome{flex:1 1 auto;font-size:clamp(24px,2.6vw,38px)}
  .mais{margin-left:auto}
  .lista{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 }
