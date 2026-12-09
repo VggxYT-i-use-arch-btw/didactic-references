@@ -93,9 +93,24 @@ footer{margin-top:58px;font-size:15px;opacity:.82}
  .card:nth-child(odd),.card:nth-child(even){margin:0}
  details.cantor summary{min-height:122px}
  details.cantor[open]{grid-column:1/-1}
- .nome{flex:1 1 auto;font-size:clamp(24px,2.6vw,38px)}
+ .nome{flex:1 1 auto;font-size:clamp(20px,1.9vw,30px)} .foto{flex-basis:27%}
  .mais{margin-left:auto}
  .lista{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 }
 
 .card::after,.fita{mix-blend-mode:multiply}
+
+/* animacoes */
+section.on{animation:entra .45s ease both}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+details.cantor summary{transition:transform .25s ease}
+details.cantor summary:hover{transform:rotate(-.4deg) scale(1.01)}
+.mais{transition:transform .35s ease}
+details.cantor[open] .mais{transform:rotate(180deg)}
+.lista{overflow:hidden}
+.video{animation:entra .4s ease both}
+.video:nth-child(2){animation-delay:.07s}.video:nth-child(3){animation-delay:.14s}
+.card{animation:entra .45s ease both}
+nav a{transition:background .25s ease,color .25s ease,transform .25s ease}
+nav a:hover{transform:rotate(-1deg)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

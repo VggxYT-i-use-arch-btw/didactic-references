@@ -20,3 +20,30 @@ document.querySelectorAll('video').forEach(function (v) {
     });
   });
 });
+
+// expande e recolhe o cantor com animacao de altura
+document.querySelectorAll('details.cantor').forEach(function (d) {
+  var sum = d.querySelector('summary'), lista = d.querySelector('.lista');
+  if (!sum || !lista) return;
+  sum.addEventListener('click', function (e) {
+    e.preventDefault();
+    if (d.open) {
+      var h = lista.offsetHeight;
+      lista.style.height = h + 'px';
+      requestAnimationFrame(function () {
+        lista.style.transition = 'height .38s ease, opacity .3s ease';
+        lista.style.height = '0px'; lista.style.opacity = '0';
+      });
+      setTimeout(function () { d.open = false; lista.removeAttribute('style'); }, 400);
+    } else {
+      d.open = true;
+      var h2 = lista.offsetHeight;
+      lista.style.height = '0px'; lista.style.opacity = '0';
+      requestAnimationFrame(function () {
+        lista.style.transition = 'height .42s ease, opacity .35s ease';
+        lista.style.height = h2 + 'px'; lista.style.opacity = '1';
+      });
+      setTimeout(function () { lista.removeAttribute('style'); }, 460);
+    }
+  });
+});
