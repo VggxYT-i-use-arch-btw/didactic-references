@@ -3,94 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Referências e vídeos da apresentação Música e ditadura, 1964 a 1969.">
-<meta name="theme-color" content="#f3e7d3">
 <title>Música e ditadura, 1964 a 1969</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --paper:#f3e7d3; --ink:#17130f; --red:#c8102e; --dark:#1c1a17; --cream:#f3e9db;
-    --head:'Oswald','Impact','Arial Narrow',sans-serif;
-    --body:'Noto Serif',Georgia,'Times New Roman',serif;
-  }
+  :root { --paper:#f2ebdd; --ink:#17130f; --red:#c8102e; }
   * { box-sizing:border-box; }
-  body {
-    margin:0; color:var(--ink); font-family:var(--body); line-height:1.5;
-    background-color:var(--paper);
-    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.035 .6' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .55 0 0 0 0 .42 0 0 0 0 .25 0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-  }
-  main { max-width:880px; margin:0 auto; padding:40px 20px 70px; }
-
-  .kicker { font-family:var(--head); font-weight:500; text-transform:uppercase;
-            letter-spacing:.04em; color:var(--red); font-size:clamp(20px,4vw,28px); margin:0; }
-  h1 { font-family:var(--head); font-weight:700; text-transform:uppercase; line-height:.95;
-       font-size:clamp(52px,12vw,104px); margin:4px 0 0; }
-  .rule { height:4px; background:var(--red); width:120px; margin:18px 0 22px; }
-
-  nav { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 8px; }
-  nav a { font-family:var(--head); font-weight:500; text-transform:uppercase; letter-spacing:.08em;
-          font-size:16px; color:var(--ink); border:2px solid var(--ink);
-          padding:8px 20px; text-decoration:none; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+         font-family:Georgia,'Times New Roman',serif; }
+  main { max-width:860px; margin:0 auto; padding:40px 22px 70px; }
+  .kicker { font-family:ui-monospace,Menlo,monospace; letter-spacing:.35em;
+            text-transform:uppercase; color:var(--red); font-size:13px; }
+  h1 { font-family:Impact,'Arial Narrow Bold',sans-serif; font-weight:700;
+       text-transform:uppercase; letter-spacing:.01em; line-height:.95;
+       font-size:clamp(44px,9vw,84px); margin:10px 0 6px; }
+  h2 { font-family:Impact,'Arial Narrow Bold',sans-serif; text-transform:uppercase;
+       font-size:clamp(28px,5vw,40px); margin:44px 0 14px; }
+  h3 { font-size:22px; margin:30px 0 8px; }
+  .rule { height:4px; background:var(--red); width:120px; margin:18px 0 26px; }
+  nav { display:flex; gap:12px; margin:8px 0 4px; }
+  nav a { font-family:ui-monospace,Menlo,monospace; text-transform:uppercase;
+          letter-spacing:.15em; font-size:14px; color:var(--ink);
+          border:2px solid var(--ink); padding:10px 18px; text-decoration:none; }
   nav a.on { background:var(--red); border-color:var(--red); color:#fff; }
-
   section { display:none; }
   section.on { display:block; }
-
-  h2 { font-family:var(--head); font-weight:700; text-transform:uppercase; letter-spacing:.01em;
-       font-size:clamp(30px,6vw,46px); line-height:1; margin:48px 0 18px; }
-  h2 span { color:var(--red); }
-
-  ul { margin:0; padding:0; list-style:none; }
-  li { margin:0 0 10px; overflow-wrap:anywhere; }
+  ul { padding-left:20px; line-height:1.55; }
+  li { margin:10px 0; overflow-wrap:anywhere; }
   a { color:var(--red); }
-
-  /* material didático */
-  .didatico li { padding-left:16px; border-left:3px solid var(--red); }
-
-  /* um bloco por slide, com a barra vermelha do deck */
-  .slide { display:grid; grid-template-columns:92px 1fr; gap:0 18px;
-           padding:18px 0; border-top:1px solid rgba(23,19,15,.18); }
-  .num { font-family:var(--head); font-weight:700; color:var(--red); font-size:44px; line-height:1; }
-  .num small { display:block; font-size:14px; font-weight:500; letter-spacing:.08em; margin-top:4px; }
-  .body { border-left:3px solid var(--red); padding-left:18px; min-width:0; }
-  .body h3 { font-family:var(--head); font-weight:700; text-transform:uppercase; letter-spacing:.01em;
-             font-size:clamp(24px,4.6vw,32px); line-height:1.05; margin:0 0 8px; }
-  .tag { font-family:var(--head); font-weight:500; color:var(--red); font-size:.6em;
-         letter-spacing:.04em; margin-left:8px; white-space:nowrap; }
-  .body ul li { font-size:16px; }
-  .body ul li:last-child { margin-bottom:0; }
-
-  /* slide do AI-5 é preto no deck */
-  .slide.dark .body { background:var(--dark); color:var(--cream); padding:14px 18px; }
-  .slide.dark .body a { color:#ff5a73; }
-  .slide.dark .tag { color:#ff5a73; }
-
-  /* vídeos */
-  .grupo { margin:34px 0 0; }
-  .grupo h3 { font-family:var(--head); font-weight:700; text-transform:uppercase;
-              font-size:clamp(28px,5vw,38px); line-height:1; margin:0 0 4px; }
-  .grupo .onde { font-family:var(--head); font-weight:500; color:var(--red);
-                 text-transform:uppercase; letter-spacing:.06em; font-size:14px; margin:0 0 14px; }
-  .video { margin:0 0 26px; }
-  .video p { margin:0 0 8px; font-size:17px; }
-  .video p b { font-weight:600; }
+  .video { margin:26px 0; }
+  .video p { margin:0 0 8px; font-size:19px; }
   video { width:100%; aspect-ratio:16/9; background:#000; display:block; }
+  footer { margin-top:60px; font-size:14px; opacity:.75; }
 
-  footer { margin-top:56px; padding-top:14px; border-top:4px solid var(--red);
-           font-size:14px; opacity:.8; }
-
-  @media (max-width:560px) {
-    .slide { grid-template-columns:1fr; gap:8px; }
-    .num { font-size:34px; }
-    .num small { display:inline; margin-left:6px; }
-  }
+  body{background:#e9dfc9;background-image:radial-gradient(ellipse at 50% 0,#f6efdd 0,#efe5cf 55%,#e3d5b8 100%)}
+  main{position:relative;background:linear-gradient(90deg,transparent 49.8%,rgba(23,19,15,.07) 50%,transparent 50.2%),#f2ebdd;box-shadow:0 10px 40px rgba(23,19,15,.25);margin:26px auto;padding:54px 48px 70px}
+  @media(max-width:640px){main{margin:0;padding:36px 22px 60px}}
+  h1{font-family:'Oswald','Arial Narrow Bold',Impact,sans-serif;font-weight:700}
+  h2{font-family:'Oswald','Arial Narrow Bold',Impact,sans-serif;border-top:3px solid var(--ink);padding-top:18px}
+  ul{list-style:none;padding:0;counter-reset:ref}
+  li{counter-increment:ref;padding:12px 0 12px 52px;position:relative;border-bottom:1px solid rgba(23,19,15,.18)}
+  li::before{content:counter(ref,decimal-leading-zero);position:absolute;left:0;top:14px;font-family:ui-monospace,Menlo,monospace;color:var(--red);font-size:14px}
+  details.cantor{border-top:3px solid var(--ink);margin-top:26px}
+  details.cantor summary{cursor:pointer;list-style:none;font-family:'Oswald','Arial Narrow Bold',Impact,sans-serif;text-transform:uppercase;font-size:clamp(30px,6vw,46px);padding:16px 40px 12px 0;position:relative}
+  details.cantor summary::-webkit-details-marker{display:none}
+  details.cantor summary::after{content:'+';position:absolute;right:4px;top:14px;color:var(--red);font-size:38px;line-height:1}
+  details.cantor[open] summary::after{content:'\2212'}
+  .video p{font-family:ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:15px}
+  .video p::before{content:'\25B6  ';color:var(--red)}
 </style>
 </head>
 <body>
 <main>
-  <p class="kicker">1964 a 1969</p>
+  <p class="kicker">Música e ditadura · 1964 a 1969</p>
   <h1 id="titulo">Referências</h1>
   <div class="rule"></div>
   <nav>
@@ -98,195 +61,92 @@
     <a href="#vid" id="tab-vid">Vídeos</a>
   </nav>
 
-  <!-- ===================== REFERÊNCIAS ===================== -->
   <section id="ref">
-    <h2>Material <span>didático</span></h2>
-    <ul class="didatico">
-      <li>Memórias da Ditadura, os festivais da canção e Pra Não Dizer Que Não Falei das Flores:
+    <h2>Material didático</h2>
+    <ul>
+      <li>Memórias da Ditadura, os festivais e a politização da música:
         <a href="https://memoriasdaditadura.org.br/cultura/pra-nao-dizer-que-nao-falei-das-flores/">memoriasdaditadura.org.br/cultura/pra-nao-dizer-que-nao-falei-das-flores</a></li>
-      <li>Memórias da Ditadura, Alegria, Alegria (Caetano Veloso):
+      <li>Memórias da Ditadura, Chico Buarque e Alegria, Alegria:
         <a href="https://memoriasdaditadura.org.br/cultura/alegria-alegria/">memoriasdaditadura.org.br/cultura/alegria-alegria</a></li>
-      <li>Musica Brasilis, Festival da Record (1967, 50 anos):
+      <li>Musica Brasilis, Festival da Record de 1967:
         <a href="https://musicabrasilis.org.br/temas/festival-da-record-de-1967-50-anos">musicabrasilis.org.br/temas/festival-da-record-de-1967-50-anos</a></li>
       <li>Wikipédia, cultura na ditadura militar brasileira:
         <a href="https://pt.wikipedia.org/wiki/Cultura_na_ditadura_militar_brasileira">pt.wikipedia.org/wiki/Cultura_na_ditadura_militar_brasileira</a></li>
-      <li>Gov.br, Memórias Reveladas, o golpe de 1964:
+      <li>Memórias Reveladas, fonte oficial sobre o golpe de 1964:
         <a href="https://www.gov.br/memoriasreveladas/pt-br/centrais-de-conteudo/destaques/60-1-anos-do-golpe">gov.br/memoriasreveladas</a></li>
-      <li>Planalto, texto do AI-5:
+      <li>Planalto, texto oficial do AI-5:
         <a href="https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm">planalto.gov.br/ccivil_03/ait/ait-05-68.htm</a></li>
-      <li>Museu da República, 1968 e o AI-5:
+      <li>Museu da República, boletim sobre 1968 e o AI-5:
         <a href="https://museudarepublica.museus.gov.br/wp-content/uploads/2019/01/BOLETIM-DEZEMBRO.pdf">museudarepublica.museus.gov.br</a></li>
     </ul>
 
-    <h2>Imagens, <span>slide a slide</span></h2>
-
-    <article class="slide">
-      <div class="num">01<small>/ 16</small></div>
-      <div class="body"><h3>Capa <span class="tag">1964 a 1969</span></h3>
-        <ul><li>Imagem do disco:
-          <a href="https://assets.webfervor.com/image/38/c4816baab4d4df2c43c089f5e5545877.jpg">assets.webfervor.com</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">02<small>/ 16</small></div>
-      <div class="body"><h3>O golpe <span class="tag">1964</span></h3>
-        <ul><li>Arquivo Nacional, fundo Correio da Manhã, via Wikimedia Commons:
-          <a href="https://commons.wikimedia.org/wiki/File:Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_15.tif">commons.wikimedia.org</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">03<small>/ 16</small></div>
-      <div class="body"><h3>Show Opinião <span class="tag">Dez. 1964</span></h3>
-        <ul><li>Imagem dos microfones:
-          <a href="https://blickindex.de/wp-content/uploads/2026/09/copertina-depeche-mode-wer-lebt-noch-1024x585.jpg">blickindex.de</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">04<small>/ 16</small></div>
-      <div class="body"><h3>Canção de protesto <span class="tag">1964</span></h3>
-        <ul>
-          <li>Memórias da Ditadura:
-            <a href="https://memoriasdaditadura.org.br/cultura/pra-nao-dizer-que-nao-falei-das-flores/">memoriasdaditadura.org.br</a></li>
-          <li>Farofafá:
-            <a href="https://farofafa.com.br/2020/07/23/a-hora-do-bacurau-sergio-ricardo/">farofafa.com.br</a></li>
-        </ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">05<small>/ 16</small></div>
-      <div class="body"><h3>Os festivais <span class="tag">A partir de 1965</span></h3>
-        <ul><li>Musica Brasilis:
-          <a href="https://musicabrasilis.org.br/temas/festival-da-record-de-1967-50-anos">musicabrasilis.org.br</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">06<small>/ 16</small></div>
-      <div class="body"><h3>A Banda × Disparada <span class="tag">1966</span></h3>
-        <ul>
-          <li>A Banda, Pulsar Imagens:
-            <a href="https://vault-us-east-1.pulsarimagens.com.br/file/thumb/24JPR831.jpg">pulsarimagens.com.br</a></li>
-          <li>Disparada, Flickr, Christopher Borges:
-            <a href="https://flic.kr/photos/christopher_borges/39082632992/">flic.kr</a></li>
-        </ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">07<small>/ 16</small></div>
-      <div class="body"><h3>Censura</h3>
-        <ul><li>Passeata de artistas de teatro em greve contra a censura, PUC-SP:
-          <a href="https://agemt.pucsp.br/noticias/resista-como-uma-mulher">agemt.pucsp.br</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">08<small>/ 16</small></div>
-      <div class="body"><h3>Chico Buarque</h3>
-        <ul><li>Kahem Artiste:
-          <a href="https://www.kahem-artiste.com/">kahem-artiste.com</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">09<small>/ 16</small></div>
-      <div class="body"><h3>Geraldo Vandré</h3>
-        <ul><li>Portal Soteropreta:
-          <a href="https://portalsoteropreta.com.br/2025/02/07/casa-do-benin-expoe-zumvi-a-bahia-em-festa-e-resistencia/">portalsoteropreta.com.br</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">10<small>/ 16</small></div>
-      <div class="body"><h3>Caetano Veloso</h3>
-        <ul><li>Rare Historical Photos, Genevieve Naylor:
-          <a href="https://rarehistoricalphotos.com/genevieve-naylor-brazil-photos/">rarehistoricalphotos.com</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">11<small>/ 16</small></div>
-      <div class="body"><h3>Tropicália <span class="tag">1967-1968</span></h3>
-        <ul><li>Memórias da Ditadura:
-          <a href="https://memoriasdaditadura.org.br/cultura/alegria-alegria/">memoriasdaditadura.org.br</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">12<small>/ 16</small></div>
-      <div class="body"><h3>Passeata dos Cem Mil <span class="tag">26 jun. 1968</span></h3>
-        <ul><li>Instituto Moreira Salles:
-          <a href="https://ims.com.br/eventos/seminario-evandro-teixeira-fotojornalismo-2026/">ims.com.br</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">13<small>/ 16</small></div>
-      <div class="body"><h3>As vaias <span class="tag">1968</span></h3>
-        <ul><li>folker.world:
-          <a href="https://folker.world/thema/latin-music/100-songs/">folker.world</a></li></ul></div>
-    </article>
-
-    <article class="slide dark">
-      <div class="num">14<small>/ 16</small></div>
-      <div class="body"><h3>AI-5 <span class="tag">13 dez. 1968</span></h3>
-        <ul><li>Gráfico feito em código, sem imagem.</li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">15<small>/ 16</small></div>
-      <div class="body"><h3>Exílio <span class="tag">&gt;1968</span></h3>
-        <ul><li>Sweetwater InSync:
-          <a href="https://www.sweetwater.com/insync/the-roots-of-country-music-maybelle-carters-influence-on-guitar/">sweetwater.com</a></li></ul></div>
-    </article>
-
-    <article class="slide">
-      <div class="num">16<small>/ 16</small></div>
-      <div class="body"><h3>Conclusão</h3>
-        <ul><li>Vídeos dos cantores: arquivos da época enviados para a apresentação (aba Vídeos).</li></ul></div>
-    </article>
-    <!-- Nara Leão: sem slide próprio no deck de 16 slides. Se criar o slide, a referência era:
-         https://akamai.sscdn.co/tb/letras-blog/wp-content/uploads/2023/09/0b75fc7-Nara-Leao.jpg (Letras)
-         e todos os números daqui para baixo sobem 1. -->
+    <h2>Referências das imagens</h2>
+    <ul>
+      <li>Slide 1, Capa: imagem do disco.
+        <a href="https://assets.webfervor.com/image/38/c4816baab4d4df2c43c089f5e5545877.jpg">assets.webfervor.com</a></li>
+      <li>Slide 2, O golpe: Arquivo Nacional, fundo Correio da Manhã, via Wikimedia Commons.
+        <a href="https://commons.wikimedia.org/wiki/File:Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_15.tif">commons.wikimedia.org</a></li>
+      <li>Slide 3, Show Opinião: imagem dos microfones.
+        <a href="https://blickindex.de/wp-content/uploads/2026/09/copertina-depeche-mode-wer-lebt-noch-1024x585.jpg">blickindex.de</a></li>
+      <li>Slide 4, Canção de protesto: Memórias da Ditadura.
+        <a href="https://memoriasdaditadura.org.br/cultura/pra-nao-dizer-que-nao-falei-das-flores/">memoriasdaditadura.org.br</a></li>
+      <li>Slide 4, Canção de protesto: Farofafá.
+        <a href="https://farofafa.com.br/2020/07/23/a-hora-do-bacurau-sergio-ricardo/">farofafa.com.br</a></li>
+      <li>Slide 5, Os festivais: Musica Brasilis.
+        <a href="https://musicabrasilis.org.br/temas/festival-da-record-de-1967-50-anos">musicabrasilis.org.br</a></li>
+      <li>Slide 6, A Banda x Disparada: Pulsar Imagens.
+        <a href="https://vault-us-east-1.pulsarimagens.com.br/file/thumb/24JPR831.jpg">pulsarimagens.com.br</a></li>
+      <li>Slide 6, A Banda x Disparada: Flickr, Christopher Borges.
+        <a href="https://flic.kr/photos/christopher_borges/39082632992/">flic.kr</a></li>
+      <li>Slide 7, Censura: passeata de artistas de teatro em greve contra a censura, Agência Mural / PUC-SP.
+        <a href="https://agemt.pucsp.br/noticias/resista-como-uma-mulher">agemt.pucsp.br</a></li>
+      <li>Slide 8, Chico Buarque: Kahem Artiste.
+        <a href="https://www.kahem-artiste.com/">kahem-artiste.com</a></li>
+      <li>Slide 9, Geraldo Vandré: Portal Soteropreta.
+        <a href="https://portalsoteropreta.com.br/2025/02/07/casa-do-benin-expoe-zumvi-a-bahia-em-festa-e-resistencia/">portalsoteropreta.com.br</a></li>
+      <li>Slide 10, Nara Leão: Letras.
+        <a href="https://akamai.sscdn.co/tb/letras-blog/wp-content/uploads/2023/09/0b75fc7-Nara-Leao.jpg">letras.com.br</a></li>
+      <li>Slide 11, Caetano Veloso: Rare Historical Photos.
+        <a href="https://rarehistoricalphotos.com/genevieve-naylor-brazil-photos/">rarehistoricalphotos.com</a></li>
+      <li>Slide 12, Tropicália: Memórias da Ditadura.
+        <a href="https://memoriasdaditadura.org.br/cultura/alegria-alegria/">memoriasdaditadura.org.br</a></li>
+      <li>Slide 13, Passeata dos Cem Mil: Instituto Moreira Salles.
+        <a href="https://ims.com.br/eventos/seminario-evandro-teixeira-fotojornalismo-2026/">ims.com.br</a></li>
+      <li>Slide 14, As vaias: folker.world.
+        <a href="https://folker.world/thema/latin-music/100-songs/">folker.world</a></li>
+      <li>Slide 15, AI-5: gráfico feito em código, sem imagem.</li>
+      <li>Slide 16, Exílio: Sweetwater InSync.
+        <a href="https://www.sweetwater.com/insync/the-roots-of-country-music-maybelle-carters-influence-on-guitar/">sweetwater.com</a></li>
+      <li>Vídeos dos cantores: arquivos da época enviados para a apresentação.</li>
+    </ul>
   </section>
 
-  <!-- ===================== VÍDEOS ===================== -->
   <section id="vid">
-    <div class="grupo">
-      <h3>Nara Leão</h3>
-      <p class="onde">Slide 3 · Show Opinião</p>
-      <div class="video"><p><b>Opinião</b></p>
-        <video controls playsinline preload="none" poster="assets/posters/opiniao.jpg" src="assets/videos/nara-leao/opiniao.webm"></video></div>
-      <div class="video"><p><b>Carcará</b></p>
-        <video controls playsinline preload="none" poster="assets/posters/carcara.jpg" src="assets/videos/nara-leao/carcara.webm"></video></div>
-      <div class="video"><p><b>Com açúcar, com afeto</b></p>
-        <video controls playsinline preload="none" poster="assets/posters/com-acucar-com-afeto.jpg" src="assets/videos/nara-leao/com-acucar-com-afeto.webm"></video></div>
-    </div>
-
-    <div class="grupo">
-      <h3>Chico Buarque</h3>
-      <p class="onde">Slide 8 · Poesia e crítica</p>
-      <div class="video"><p><b>A Banda (1966)</b>, a festa breve que consola a rua.</p>
-        <video controls playsinline preload="none" poster="assets/posters/a-banda.jpg" src="assets/videos/chico-buarque/a-banda.webm"></video></div>
-      <div class="video"><p><b>Roda Viva (1967)</b>, a roda que gira e leva os sonhos.</p>
-        <video controls playsinline preload="none" poster="assets/posters/roda-viva.jpg" src="assets/videos/chico-buarque/roda-viva.webm"></video></div>
-      <div class="video"><p><b>Sabiá (1968)</b>, o desejo de voltar para casa em tempo de medo.</p>
-        <video controls playsinline preload="none" poster="assets/posters/sabia.jpg" src="assets/videos/chico-buarque/sabia.webm"></video></div>
-    </div>
-
-    <div class="grupo">
-      <h3>Geraldo Vandré</h3>
-      <p class="onde">Slide 9 · Canção e ação</p>
-      <div class="video"><p><b>Porta-Estandarte (1966)</b>, o carnaval como anúncio de liberdade.</p>
-        <video controls playsinline preload="none" poster="assets/posters/porta-estandarte.jpg" src="assets/videos/geraldo-vandre/porta-estandarte.webm"></video></div>
-      <div class="video"><p><b>Disparada (1966)</b>, o boiadeiro que percebe a prisão.</p>
-        <video controls playsinline preload="none" poster="assets/posters/disparada.jpg" src="assets/videos/geraldo-vandre/disparada.webm"></video></div>
-      <div class="video"><p><b>Pra Não Dizer Que Não Falei das Flores (1968)</b>, chamado direto para agir.</p>
-        <video controls playsinline preload="none" poster="assets/posters/pra-nao-dizer-que-nao-falei-das-flores.jpg" src="assets/videos/geraldo-vandre/pra-nao-dizer-que-nao-falei-das-flores.webm"></video></div>
-    </div>
-
-    <div class="grupo">
-      <h3>Caetano Veloso</h3>
-      <p class="onde">Slide 10 · Liberdade para misturar</p>
-      <div class="video"><p><b>Alegria, Alegria (1967)</b>, jovem cercado por notícias e propagandas.</p>
-        <video controls playsinline preload="none" poster="assets/posters/alegria-alegria.jpg" src="assets/videos/caetano-veloso/alegria-alegria.webm"></video></div>
-      <div class="video"><p><b>Tropicália (1968)</b>, o Brasil moderno e atrasado na mesma imagem.</p>
-        <video controls playsinline preload="none" poster="assets/posters/tropicalia.jpg" src="assets/videos/caetano-veloso/tropicalia.webm"></video></div>
-      <div class="video"><p><b>É Proibido Proibir (1968)</b>, a defesa da invenção contra a plateia e contra a censura.</p>
-        <video controls playsinline preload="none" poster="assets/posters/e-proibido-proibir.jpg" src="assets/videos/caetano-veloso/e-proibido-proibir.webm"></video></div>
-    </div>
+    <details class="cantor"><summary>Chico Buarque</summary>
+    <div class="video"><p>A Banda</p>
+      <video controls preload="none" poster="assets/posters/a-banda.jpg" src="assets/videos/chico-buarque/a-banda.webm"></video></div>
+    <div class="video"><p>Roda Viva</p>
+      <video controls preload="none" poster="assets/posters/roda-viva.jpg" src="assets/videos/chico-buarque/roda-viva.webm"></video></div>
+    <div class="video"><p>Sabiá</p>
+      <video controls preload="none" poster="assets/posters/sabia.jpg" src="assets/videos/chico-buarque/sabia.webm"></video></div></details><details class="cantor"><summary>Geraldo Vandré</summary>
+    <div class="video"><p>Porta-Estandarte</p>
+      <video controls preload="none" poster="assets/posters/porta-estandarte.jpg" src="assets/videos/geraldo-vandre/porta-estandarte.webm"></video></div>
+    <div class="video"><p>Disparada</p>
+      <video controls preload="none" poster="assets/posters/disparada.jpg" src="assets/videos/geraldo-vandre/disparada.webm"></video></div>
+    <div class="video"><p>Pra Não Dizer Que Não Falei das Flores</p>
+      <video controls preload="none" poster="assets/posters/pra-nao-dizer-que-nao-falei-das-flores.jpg" src="assets/videos/geraldo-vandre/pra-nao-dizer-que-nao-falei-das-flores.webm"></video></div></details><details class="cantor"><summary>Nara Leão</summary>
+    <div class="video"><p>Opinião</p>
+      <video controls preload="none" poster="assets/posters/opiniao.jpg" src="assets/videos/nara-leao/opiniao.webm"></video></div>
+    <div class="video"><p>Carcará</p>
+      <video controls preload="none" poster="assets/posters/carcara.jpg" src="assets/videos/nara-leao/carcara.webm"></video></div>
+    <div class="video"><p>Com açúcar, com afeto</p>
+      <video controls preload="none" poster="assets/posters/com-acucar-com-afeto.jpg" src="assets/videos/nara-leao/com-acucar-com-afeto.webm"></video></div></details><details class="cantor"><summary>Caetano Veloso</summary>
+    <div class="video"><p>Alegria, Alegria</p>
+      <video controls preload="none" poster="assets/posters/alegria-alegria.jpg" src="assets/videos/caetano-veloso/alegria-alegria.webm"></video></div>
+    <div class="video"><p>Tropicália</p>
+      <video controls preload="none" poster="assets/posters/tropicalia.jpg" src="assets/videos/caetano-veloso/tropicalia.webm"></video></div>
+    <div class="video"><p>É Proibido Proibir</p>
+      <video controls preload="none" poster="assets/posters/e-proibido-proibir.jpg" src="assets/videos/caetano-veloso/e-proibido-proibir.webm"></video></div></details>
   </section>
 
   <footer>Apresentação escolar sobre música brasileira durante a ditadura militar, 1964 a 1969.</footer>
@@ -301,7 +161,6 @@
     document.getElementById('titulo').textContent = vid ? 'Vídeos' : 'Referências';
     document.title = (vid ? 'Vídeos' : 'Referências') + ' · Música e ditadura, 1964 a 1969';
     if (!vid) document.querySelectorAll('video').forEach(function (v) { v.pause(); });
-    window.scrollTo(0, 0);
   }
   addEventListener('hashchange', show);
   show();
