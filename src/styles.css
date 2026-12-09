@@ -15,9 +15,7 @@ body{margin:0;color:var(--ink);font-family:'Source Serif 4',Georgia,serif;
   radial-gradient(circle at 14% 46%,rgba(90,60,26,.18) 0 18px,transparent 48px),
   linear-gradient(90deg,rgba(96,68,32,.28),transparent 7%,transparent 93%,rgba(96,68,32,.28)),
   linear-gradient(178deg,#ecd9ae,#e0c896 45%,#d8bd87)}
-body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:50;;opacity:.16;background-image:url(paper.svg);background-size:600px}
 main{max-width:1180px;margin:0 auto;padding:26px 18px 70px;position:relative}
-main::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.18;background-image:url(paper.svg);background-size:600px}
 .kicker{font-family:Oswald,'Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;
  letter-spacing:.015em;font-size:clamp(21px,5.9vw,34px);margin:0 0 12px;white-space:nowrap}
 .titulo-wrap{text-align:center;position:relative;margin:0 -18px;padding:14px 10px}
