@@ -15,13 +15,13 @@ body{margin:0;color:var(--ink);font-family:'Source Serif 4',Georgia,serif;
   radial-gradient(circle at 14% 46%,rgba(90,60,26,.18) 0 18px,transparent 48px),
   linear-gradient(90deg,rgba(96,68,32,.28),transparent 7%,transparent 93%,rgba(96,68,32,.28)),
   linear-gradient(178deg,#ecd9ae,#e0c896 45%,#d8bd87)}
-body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:50;;opacity:.5;background-image:url(paper.svg);background-size:600px}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:50;;opacity:.16;background-image:url(paper.svg);background-size:600px}
 main{max-width:1180px;margin:0 auto;padding:26px 18px 70px;position:relative}
-main::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.55;;background-image:url(paper.svg);background-size:600px}
+main::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.18;background-image:url(paper.svg);background-size:600px}
 .kicker{font-family:Oswald,'Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;
  letter-spacing:.015em;font-size:clamp(21px,5.9vw,34px);margin:0 0 12px;white-space:nowrap}
 .titulo-wrap{text-align:center;position:relative;margin:0 -18px;padding:14px 10px}
-.faixa{drop-shadow(0 2px 2px rgba(70,40,14,.35));position:absolute;left:0;right:0;top:18px;bottom:18px;background:linear-gradient(180deg,#c9242c,#a91b22);background-image:url(paper.svg),linear-gradient(180deg,#c9242c,#a91b22);background-size:500px,auto;clip-path:polygon(0 10%,4% 6%,9% 11%,15% 5%,22% 10%,29% 6%,37% 11%,45% 5%,53% 10%,61% 6%,69% 11%,77% 5%,84% 10%,91% 6%,96% 11%,100% 7%,100% 90%,95% 95%,89% 90%,82% 96%,75% 91%,67% 97%,59% 92%,51% 96%,43% 91%,35% 97%,27% 92%,19% 96%,12% 91%,6% 95%,0 92%)}
+.faixa{drop-shadow(0 2px 2px rgba(70,40,14,.35));position:absolute;left:0;right:0;top:18px;bottom:18px;background:linear-gradient(180deg,#c9242c,#a91b22);clip-path:polygon(0 10%,4% 6%,9% 11%,15% 5%,22% 10%,29% 6%,37% 11%,45% 5%,53% 10%,61% 6%,69% 11%,77% 5%,84% 10%,91% 6%,96% 11%,100% 7%,100% 90%,95% 95%,89% 90%,82% 96%,75% 91%,67% 97%,59% 92%,51% 96%,43% 91%,35% 97%,27% 92%,19% 96%,12% 91%,6% 95%,0 92%)}
 h1{position:relative;display:inline-block;margin:0;background:linear-gradient(180deg,#faf3e0,#f1e5c8);color:var(--ink);
  font-family:Oswald,'Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;
  font-size:clamp(58px,16.5vw,118px);line-height:1.04;padding:14px 16px 10px;transform:rotate(-.7deg);
