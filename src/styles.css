@@ -6,7 +6,7 @@
 :root{--paper:#e6d3a8;--paper2:#f7f0dc;--ink:#191410;--red:#bc1f26}
 *{box-sizing:border-box}
 html,body{overflow-x:hidden}
-body{margin:0;color:var(--ink);font-family:'Source Serif 4',Georgia,serif;background:linear-gradient(178deg,#ecd9ae,#dcc28f)}
+body{margin:0;color:var(--ink);font-family:'Source Serif 4',Georgia,serif;background:url(paper.svg),linear-gradient(178deg,#ecd9ae,#dcc28f);background-size:600px,auto}
 main{max-width:1180px;margin:0 auto;padding:26px 18px 70px;position:relative}
 .kicker{font-family:Oswald,'Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;
  letter-spacing:.015em;font-size:clamp(21px,5.9vw,34px);margin:0 0 12px;white-space:nowrap}
