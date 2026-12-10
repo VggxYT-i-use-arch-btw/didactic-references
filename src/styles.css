@@ -98,7 +98,7 @@ footer{margin-top:58px;font-size:15px;opacity:.82}
 .frame{background:#000}
 .bigplay{position:absolute;inset:0;width:100%;border:0;background:rgba(20,14,8,.18);cursor:pointer;padding:0}
 .bigplay span{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:var(--red);border:3px solid #f7efda}
-.bigplay span::after{content:'';position:absolute;left:29px;top:21px;border-left:26px solid #f7efda;border-top:16px solid transparent;border-bottom:16px solid transparent}
+.bigplay span::after{content:'';position:absolute;left:27px;top:21px;border-left:26px solid #f7efda;border-top:16px solid transparent;border-bottom:16px solid transparent}
 .bigplay:focus-visible,.pbtn:focus-visible,.seek:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .controls{display:flex;align-items:center;gap:10px;background:#f7efda;border:3px solid var(--ink);border-top:0;padding:8px 10px}
 .pbtn{flex:0 0 auto;min-width:42px;height:38px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-family:Oswald,'Arial Narrow',sans-serif;font-size:17px;cursor:pointer;padding:0 8px}
