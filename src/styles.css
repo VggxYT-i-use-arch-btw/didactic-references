@@ -92,7 +92,22 @@ footer{margin-top:58px;font-size:15px;opacity:.82}
 
 
 .frame{position:relative}
-.tap{position:absolute;inset:0;width:100%;border:0;background:transparent;cursor:pointer;padding:0}
-.tap::after{content:'';position:absolute;left:50%;top:50%;transform:translate(-38%,-50%);
- border-left:34px solid rgba(247,240,220,.92);border-top:21px solid transparent;border-bottom:21px solid transparent}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* player customizado */
+.frame{background:#000}
+.bigplay{position:absolute;inset:0;width:100%;border:0;background:rgba(20,14,8,.18);cursor:pointer;padding:0}
+.bigplay span{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:var(--red);border:3px solid #f7efda}
+.bigplay span::after{content:'';position:absolute;left:29px;top:21px;border-left:26px solid #f7efda;border-top:16px solid transparent;border-bottom:16px solid transparent}
+.bigplay:focus-visible,.pbtn:focus-visible,.seek:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.controls{display:flex;align-items:center;gap:10px;background:#f7efda;border:3px solid var(--ink);border-top:0;padding:8px 10px}
+.pbtn{flex:0 0 auto;min-width:42px;height:38px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-family:Oswald,'Arial Narrow',sans-serif;font-size:17px;cursor:pointer;padding:0 8px}
+.pbtn.on{background:var(--red);border-color:var(--red);color:#f7efda}
+.seek{flex:1 1 auto;min-width:60px;height:28px;margin:0;background:transparent;cursor:pointer;-webkit-appearance:none;appearance:none}
+.seek::-webkit-slider-runnable-track{height:8px;background:linear-gradient(90deg,var(--red) var(--fill,0%),#d8c69a var(--fill,0%))}
+.seek::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-6px;border-radius:50%;background:var(--ink);border:3px solid #f7efda}
+.seek::-moz-range-track{height:8px;background:#d8c69a}
+.seek::-moz-range-progress{height:8px;background:var(--red)}
+.seek::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--ink);border:3px solid #f7efda}
+.tempo{flex:0 0 auto;font-family:Oswald,'Arial Narrow',sans-serif;font-size:15px;letter-spacing:.04em;white-space:nowrap}
+@media(max-width:480px){.tempo{font-size:13px}.pbtn{min-width:38px;padding:0 5px}}
